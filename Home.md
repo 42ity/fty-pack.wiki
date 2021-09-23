@@ -5,4 +5,5 @@ fty-pack is a small library for converting data between `json`, `yaml`, `zconfig
 * [Short description](About-the-pack)
 * [Basic types](Basic-types)
 * [Complex types](Complex-types)
-  * [Enum](Enum-type)
+  * [pack::Enum](Enum-type)  
+  * [pack::ObjectList](ObjectList-type)
