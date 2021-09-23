@@ -1,4 +1,4 @@
-## pack::ObjectList<T>
+## pack::ObjectList\<T\>
 
 Object list where T is child class of the pack::Node. This type is like a `std::vector`
 
