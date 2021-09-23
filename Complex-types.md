@@ -11,7 +11,7 @@ Pack contains few complex types to cover serialization/deserialization types.
 | Variant                 | union                    |
 | Value<[BasicType](Basic-types)>       | BasicType               |
 
-All types inherited from Attrbute class and have methods:
+All types are inherited from Attrbute class and have methods:
 ```cpp
 bool        compare(const Attribute& other) const // Compare with other attribute, if other is different type, returns false
 std::string typeName() const                      // Human readable type name as, map, list, int32_t etc
