@@ -21,7 +21,7 @@ Some useful methods:
 * Sorts list by comparison function object. Comparison function object should be same as described in [std::sort](https://en.cppreference.com/w/cpp/algorithm/sort)
   ```cpp
     template <typename Func>
-    void     sort(Func&& func);
+    void sort(Func&& func);
   ```
 * Returns a reference to the object by specified index. No bounds checking is performed. Accessing a nonexistent object through this operator is undefined behavior. 
   ```cpp
@@ -30,10 +30,10 @@ Some useful methods:
   ```
 * Checks if the container has no elements
   ```cpp
-    bool     empty() const;
+    bool empty() const;
   ```
 
-## Example:
+## Example
 ```cpp
 struct MyData: public pack::Node
 {
