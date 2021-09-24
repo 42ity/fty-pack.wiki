@@ -4,7 +4,7 @@ Pack contains few complex types to cover serialization/deserialization types.
 | ----------------------- | ------------------------ |
 | [Enum](Enum-type)\<T\>  | enum class               |
 | [ObjectList](ObjectList-type)\<T\>         | std::vector<T>           |
-| ValueList\<[BasicType](Basic-types)\> | std::vector<T>           |
+| [ValueList](ValueList-type)\<[BasicType](Basic-types)\> | std::vector<BasicType>           |
 | Map\<T\>                | std::map<std::string, T> |
 | ValueMap\<[BasicType](Basic-types)\>  | std::map<std::string, T> |
 | Node                    | struct                   |
