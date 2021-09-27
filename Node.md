@@ -24,7 +24,7 @@ Where is:
 
 ```META``` is necessary macro to create meta information of this struct. Format is META(This class name, Fields...)
 
-### Inner structures or pack::Node aggregation:
+### Aggregation
 For aggregation everything what you need is just define sub structure somewhere. For example in body of your node. (it could be outside... everywhere)
 ```cpp
 struct Obj: public pack::Node
