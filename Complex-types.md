@@ -6,7 +6,7 @@ Pack contains few complex types to cover serialization/deserialization types.
 | [ObjectList](ObjectList-type)\<T\>         | std::vector<T>           |
 | [ValueList](ValueList-type)\<[BasicType](Basic-types)\> | std::vector<BasicType>           |
 | [Map](Map-type)\<T\>                | std::map<std::string, T> |
-| ValueMap\<[BasicType](Basic-types)\>  | std::map<std::string, T> |
+| [ValueMap](ValueMap-type)\<[BasicType](Basic-types)\>  | std::map<std::string, T> |
 | Node                    | struct                   |
 | Variant                 | union                    |
 | Value<[BasicType](Basic-types)>       | BasicType               |
