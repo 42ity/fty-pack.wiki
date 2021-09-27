@@ -7,9 +7,8 @@ Pack contains few complex types to cover serialization/deserialization types.
 | [ValueList](ValueList-type)\<[BasicType](Basic-types)\> | std::vector<BasicType>           |
 | [Map](Map-type)\<T\>                | std::map<std::string, T> |
 | [ValueMap](ValueMap-type)\<[BasicType](Basic-types)\>  | std::map<std::string, T> |
-| Node                    | struct                   |
+| [Node](Node)                     | struct                   |
 | Variant                 | union                    |
-| Value<[BasicType](Basic-types)>       | BasicType               |
 
 All types are inherited from Attrbute class and have such methods:
 * Compare with other attribute, returns true if both attributes are equal. If `other` is different type, returns false
