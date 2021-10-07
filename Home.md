@@ -1,6 +1,6 @@
 DTO Tools library
 
-fty-pack is a small library for converting data between `json`, `yaml`, `zconfig`, `protobuf` respresentation and C++ structs.
+fty-pack is a data transfer object (DTO) library for converting data between `json`, `yaml`, `zconfig`, `protobuf` representations and C++ structs.
 
 * [Short description](About-the-pack)
 * [Basic types](Basic-types)
